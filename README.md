@@ -136,11 +136,10 @@ Dashboard features include:
 ## 📁 Repository Structure
 
 ```text
-CogniStream/
+cognistream-Sayan/
 │
-├── README.md
-├── CogniStream_Complete.ipynb
-├── requirements.txt
+├── Dashboard/
+│   └── Dashboard screenshots
 │
 ├── Dataset/
 │   ├── developers.csv
@@ -148,15 +147,10 @@ CogniStream/
 │   ├── session_logs.csv
 │   └── interruption_events.json
 │
-├── Results/
-│   ├── regression_results.csv
-│   ├── developer_ranking.csv
-│   └── team_findings.csv
-│
-└── Dashboard/
-    └── Dashboard screenshots
+├── CogniStream_Complete_SAYAN merged1.ipynb
+├── README.md
+└── requirements.txt
 ```
-
 *The structure above describes the intended organization of the repository.*
 
 ## ⚙️ Installation & Usage
